@@ -58,22 +58,17 @@
 
 ## 🖼️ Gallery
 
-<details>
-  <summary><b>Click to expand screenshots</b></summary>
-  <br>
-  
-  #### Customer Views
-  - **Movie Dashboard:** <br> <img src="screenshots/list.png" width="700" />
-  - **Seat Selection:** <br> <img src="screenshots/seats.png" width="700" />
-  - **Food & Drinks:** <br> <img src="screenshots/snacks.png" width="700" />
-  - **Checkout & Payment:** <br> <img src="screenshots/payment.png" width="700" />
+#### Customer Views
+- **Movie Dashboard:** <br> <img src="screenshots/list.png" width="700" />
+- **Seat Selection:** <br> <img src="screenshots/seats.png" width="700" />
+- **Food & Drinks:** <br> <img src="screenshots/snacks.png" width="700" />
+- **Checkout & Payment:** <br> <img src="screenshots/payment.png" width="700" />
 
-  #### Admin Views
-  - **Manage Movies:** <br> <img src="screenshots/manage.png" width="700" />
-  - **Manage Showtimes:** <br> <img src="screenshots/showtime.png" width="700" />
-  - **Booking Details:** <br> <img src="screenshots/bookings.png" width="700" />
-  - **Sales Report:** <br> <img src="screenshots/report.png" width="700" />
-</details>
+#### Admin Views
+- **Manage Movies:** <br> <img src="screenshots/manage.png" width="700" />
+- **Manage Showtimes:** <br> <img src="screenshots/showtime.png" width="700" />
+- **Booking Details:** <br> <img src="screenshots/bookings.png" width="700" />
+- **Sales Report:** <br> <img src="screenshots/report.png" width="700" />
 
 ---
 
