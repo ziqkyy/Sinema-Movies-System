@@ -179,11 +179,12 @@ INSERT INTO `users` (`user_id`, `username`, `password_hash`, `email`, `phone_no`
 --   admin@sinema.test   / admin123
 --   manager@sinema.test / manager123
 --   staff@sinema.test   / staff123
+--   (admin passwords are stored as SHA-256 hashes, Base64, like the users table)
 -- =========================================================
 INSERT INTO `admins` (`admin_id`, `user_id`, `position`, `adminEmail`, `role`, `password`) VALUES
-(1, 1, 'System Administrator', 'admin@sinema.test', 'ADMIN', 'admin123'),
-(2, 2, 'Cinema Manager', 'manager@sinema.test', 'ADMIN', 'manager123'),
-(3, 3, 'Operations Staff', 'staff@sinema.test', 'ADMIN', 'staff123');
+(1, 1, 'System Administrator', 'admin@sinema.test', 'ADMIN', 'JAvlGPq9JyTdtvBO6x2llnRI1+gxwIyPqCKAn3THIKk='),
+(2, 2, 'Cinema Manager', 'manager@sinema.test', 'ADMIN', 'hmSFeWz6jXwM9xEWQCBbgwdkM1R1d1EdgfgDCumezqU='),
+(3, 3, 'Operations Staff', 'staff@sinema.test', 'ADMIN', 'EBdue3sk0xes/PjSBkz9LyThVPe1qWYDB31e+BPWprY=');
 
 -- =========================================================
 -- DATA: 36 SHOWTIMES ACROSS 6 DAYS

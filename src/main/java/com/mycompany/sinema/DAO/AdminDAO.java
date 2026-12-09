@@ -3,9 +3,18 @@ package com.mycompany.sinema.DAO;
 import com.mycompany.sinema.model.Admin;
 import com.mycompany.sinema.util.DBConnection;
 
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
 import java.sql.*;
+import java.util.Base64;
 
 public class AdminDAO {
+
+    // Admin passwords are stored as SHA-256 hashes (Base64), the same as the users table.
+    static String hash(String password) throws Exception {
+        MessageDigest md = MessageDigest.getInstance("SHA-256");
+        return Base64.getEncoder().encodeToString(md.digest(password.getBytes(StandardCharsets.UTF_8)));
+    }
 
     public Admin authenticate(String email, String password) throws Exception {
         String sql = "SELECT admin_id, user_id, position, adminEmail, role, password " +
@@ -15,7 +24,7 @@ public class AdminDAO {
                 PreparedStatement ps = conn.prepareStatement(sql)) {
 
             ps.setString(1, email);
-            ps.setString(2, password);
+            ps.setString(2, hash(password));
 
             try (ResultSet rs = ps.executeQuery()) {
                 if (rs.next()) {
@@ -89,7 +98,7 @@ public class AdminDAO {
                     try (PreparedStatement psA = conn.prepareStatement(updateAdminsWithPass)) {
                         psA.setString(1, a.getAdminEmail());
                         psA.setString(2, a.getPosition());
-                        psA.setString(3, newPasswordOrNull); // (ideally hash)
+                        psA.setString(3, hash(newPasswordOrNull.trim()));
                         psA.setInt(4, a.getAdminId());
                         psA.executeUpdate();
                     }
